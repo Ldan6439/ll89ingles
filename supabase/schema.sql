@@ -94,3 +94,26 @@ grant select, insert, update on public.student_progress to authenticated;
 -- update public.profiles set role = 'admin', status = 'approved'
 -- where lower(email) = lower('YOUR_ADMIN_EMAIL')
 --   and id = (select id from auth.users where lower(email) = lower('YOUR_ADMIN_EMAIL'));
+
+
+-- Assessment history and recovery attempts
+create table if not exists public.assessment_results (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  assessment_key text not null check (assessment_key in ('revision1','revision2','revision3','revision4','final','recovery_revision1','recovery_revision2','recovery_revision3','recovery_revision4','recovery_final')),
+  parent_assessment_key text,
+  score integer not null check (score >= 0),
+  total integer not null check (total > 0 and score <= total),
+  passed boolean not null,
+  completed_at timestamptz not null default now()
+);
+create index if not exists assessment_results_user_completed_idx on public.assessment_results (user_id, completed_at desc);
+create index if not exists assessment_results_key_idx on public.assessment_results (assessment_key, completed_at desc);
+alter table public.assessment_results enable row level security;
+drop policy if exists "Students read own assessment results and admins read all" on public.assessment_results;
+create policy "Students read own assessment results and admins read all" on public.assessment_results for select to authenticated
+using (user_id = (select auth.uid()) or (select private.is_grammarway_admin()));
+drop policy if exists "Approved students insert own assessment results" on public.assessment_results;
+create policy "Approved students insert own assessment results" on public.assessment_results for insert to authenticated
+with check (user_id = (select auth.uid()) and (select private.is_grammarway_approved_student()));
+grant select, insert on public.assessment_results to authenticated;

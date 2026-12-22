@@ -1,34 +1,34 @@
 const units = [
- ["Be: am / is / are","Verb to be","✦","Aprende a usar el verbo be."],
- ["Possessive adjectives","My, your, his, her","⌂","Habla de pertenencias."],
- ["Have got","Have / has got","＋","Describe lo que tienes."],
- ["Plural nouns","Singular and plural","▤","Forma plurales en inglés."],
- ["Articles","A / an / the","◉","Usa los artículos correctamente."],
- ["Demonstratives","This / that / these / those","☞","Señala personas y objetos."],
- ["There is / There are","Describing places","⌂","Describe lo que hay en un lugar."],
- ["Countable nouns","Some / any","◌","Habla de cantidades."],
- ["Present simple","Daily routines","↻","Expresa hábitos y rutinas."],
- ["Adverbs of frequency","Always / usually / never","◷","Indica con qué frecuencia."],
- ["Present continuous","Actions now","▷","Describe acciones en progreso."],
- ["Present simple vs continuous","Two present forms","⇄","Distingue hábitos y acciones actuales."],
- ["Can / can't","Ability and permission","✓","Expresa habilidad y permiso."],
- ["Past simple: be","Was / were","◴","Habla de situaciones pasadas."],
- ["Past simple","Regular and irregular verbs","←","Cuenta acciones terminadas."],
- ["Future forms","Will / going to","↗","Habla del futuro."],
- ["Comparatives","Comparing things","⇧","Compara personas y objetos."],
- ["Superlatives","The biggest / the best","★","Expresa el grado máximo."],
- ["Prepositions","Time and place","⌖","Ubica acciones y objetos."],
- ["Revision","Review and progress","◎","Repasa lo aprendido."]
+ ["Plurals / Countable Nouns – Uncountable Nouns","Plural forms and noun types","▤","Forma plurales y distingue sustantivos contables e incontables."],
+ ["Subject Personal Pronouns / The Verb “To be”","I, you, he, she / am, is, are","✦","Usa pronombres personales y el verbo to be."],
+ ["Articles (A / An – The) / This – That – These – Those","Articles and demonstratives","◉","Elige artículos y señala objetos cercanos o lejanos."],
+ ["The Verbs “Have Got” – “Can”","Possession and ability","＋","Expresa posesión, habilidad y posibilidad."],
+ ["Possessives (Possessive case / Possessive adjectives – pronouns)","Whose? My, mine, ’s","⌂","Indica pertenencia con distintas formas posesivas."],
+ ["Present Continuous","Actions happening now","▷","Describe acciones que están ocurriendo."],
+ ["Object Pronouns / The Imperative","Me, him, us / Open the door","☞","Usa pronombres de objeto e instrucciones."],
+ ["There Is – Are / Some – Any – No","Describing existence and quantity","◌","Expresa qué hay y habla de cantidades."],
+ ["Present Simple (Present Simple vs Present Continuous)","Habits and actions now","↻","Distingue rutinas de acciones en progreso."],
+ ["A lot of – Much – Many / (A) little – (A) few","Quantifiers","◷","Expresa cantidades grandes y pequeñas."],
+ ["Past Simple (Was/Were – Had)","Past forms of be and have","◴","Habla de estados y posesiones en el pasado."],
+ ["Past Simple (Regular/Irregular Verbs)","Past actions","←","Describe acciones pasadas terminadas."],
+ ["Present Perfect (Past Simple vs Present Perfect)","Experience and finished time","⇄","Distingue experiencias y momentos pasados definidos."],
+ ["Prepositions (Time – Place – Movement)","At, in, on / movement","⌖","Ubica momentos, lugares y movimientos."],
+ ["The Future (Will – Be Going To – Present Continuous)","Future forms","↗","Habla de decisiones, planes y acuerdos futuros."],
+ ["Adjectives / Adverbs / Comparisons","Describing and comparing","⇧","Describe y compara con adjetivos y adverbios."],
+ ["Questions (Subject/Object Questions – Question Tags)","Asking questions","？","Formula preguntas y añade question tags."],
+ ["Modal Verbs (Can – Could – May – Must – Needn’t – Shall – Will)","Ability, permission and obligation","✓","Expresa capacidad, permiso, obligación y ofrecimientos."],
+ ["Infinitive / The “-ing form” / Too – Enough","Verb patterns and degree","∞","Usa infinitivos, formas -ing y expresiones de grado."],
+ ["Both – Neither – All / None","Quantity and agreement","◎","Expresa inclusión y ausencia con estas formas."]
 ];
 const lessonDetails = {
-  0:{es:"El verbo be significa ser o estar. Cambia según el sujeto: I am, you are, he/she/it is, we are, they are.",en:"The verb be describes identity, condition or location. Its form changes with the subject.",example:"I am a student. / Yo soy estudiante.\nShe is happy. / Ella está feliz.",q:"Choose the correct sentence:",opts:["They is friends.","They are friends.","They am friends."],a:1,why:"They se combina con are: They are friends."},
-  1:{es:"Los adjetivos posesivos indican a quién pertenece algo: my (mi), your (tu), his (su de él), her (su de ella), its (su de eso), our (nuestro), their (su de ellos).",en:"Possessive adjectives come before a noun and show who owns something.",example:"This is my book. / Este es mi libro.\nTheir house is big. / Su casa es grande.",q:"Complete: Anna loves ___ dog.",opts:["his","her","their"],a:1,why:"Her corresponde a Anna (she)."},
-  2:{es:"Have got / has got expresa posesión. Usa have got con I, you, we, they; y has got con he, she, it.",en:"Use have got or has got to talk about possession.",example:"I have got a sister. / Tengo una hermana.\nHe has got a bike. / Él tiene una bicicleta.",q:"Choose: My brother ___ blue eyes.",opts:["have got","has got","are got"],a:1,why:"My brother = he, por eso usamos has got."}
+  0:{es:"Los sustantivos contables pueden contarse individualmente (one book, two books). Los incontables se tratan normalmente como una masa o concepto (water, rice, information). Muchos plurales añaden -s; después de s, sh, ch, x o z suelen añadir -es. Consonante + y suele cambiar a -ies.",en:"Countable nouns have singular and plural forms. Uncountable nouns are not normally counted individually. Many plurals take -s; nouns ending in s, sh, ch, x or z commonly take -es. A consonant + y usually changes to -ies.",example:"one book → two books / un libro → dos libros\none box → two boxes / una caja → dos cajas\nwater (uncountable) / agua (incontable)",q:"Choose the correct plural: one city, two ___.",opts:["citys","cities","cityes"],a:1,why:"Consonante + y cambia a -ies: city → cities."},
+  1:{es:"Los pronombres personales de sujeto indican quién realiza la acción: I, you, he, she, it, we, they. El verbo to be significa ser o estar: I am; you/we/they are; he/she/it is.",en:"Subject personal pronouns identify who does the action. The verb to be changes form: I am; you, we and they are; he, she and it is.",example:"They are friends. / Ellos son amigos.\nShe is at home. / Ella está en casa.",q:"Complete: My brother ___ twelve years old.",opts:["am","are","is"],a:2,why:"My brother equivale a he; usamos is."},
+  2:{es:"Usamos a o an con un sustantivo contable singular cuando no es específico; the cuando hablamos de algo identificado. This/these señalan algo cercano; that/those, algo más lejano. This/that son singulares y these/those plurales.",en:"Use a or an with a non-specific singular countable noun. Use the for something identified. This/these refer to things nearby; that/those refer to things farther away.",example:"an orange / una naranja\nthe door / la puerta\nThese books are new. / Estos libros son nuevos.",q:"Choose: ___ are my keys (near me).",opts:["That","Those","These"],a:2,why:"These es plural y señala objetos cercanos."}
 };
 let completed = JSON.parse(localStorage.getItem("gwa_completed")||"[]");
 let tab = "register";
 const $ = s => document.querySelector(s);
-function renderUnits(){ $("#unitGrid").innerHTML=units.map((u,i)=>'<button class="unit-card" data-unit="'+i+'"><div class="unit-top"><span>UNIT '+String(i+1).padStart(2,"0")+'</span><span class="unit-icon">'+(completed.includes(i)?"✓":u[2])+'</span></div><div><h3>'+u[0]+'</h3><p>'+u[3]+'</p></div><span class="unit-link">'+(completed.includes(i)?"COMPLETED · REVIEW":"START LESSON →")+'</span></button>').join(""); const n=Math.round(completed.length/units.length*100);$("#progressText").textContent=n+"% completado";$("#progressBar").style.width=n+"%";}
+function renderUnits(){const cards=[];units.forEach((u,i)=>{cards.push('<button class="unit-card" data-unit="'+i+'"><div class="unit-top"><span>UNIT '+String(i+1).padStart(2,"0")+'</span><span class="unit-icon">'+(completed.includes(i)?"✓":u[2])+'</span></div><div><h3>'+u[0]+'</h3><p>'+u[3]+'</p></div><span class="unit-link">'+(completed.includes(i)?"COMPLETED · REVIEW":"START LESSON →")+'</span></button>');if([4,9,14,19].includes(i))cards.push('<div class="review-divider"><b>REVISION '+([4,9,14,19].indexOf(i)+1)+'</b><span>Review Units 1–'+(i+1)+'</span></div>');});$("#unitGrid").innerHTML=cards.join("");const n=Math.round(completed.length/units.length*100);$("#progressText").textContent=n+"% completado";$("#progressBar").style.width=n+"%";}
 function openLesson(i){const u=units[i],d=lessonDetails[i]||{es:"En esta unidad estudiarás "+u[1]+". Esta es una introducción de muestra. El contenido detallado se desarrollará siguiendo el temario confirmado del curso.",en:"In this unit, you will study "+u[1]+". This is a sample introduction. Full lesson content will follow the confirmed course syllabus.",example:"Study the rule. / Estudia la regla.",q:"¿Has revisado esta introducción?",opts:["Sí, continuar","Volver a leer"],a:0,why:"¡Muy bien! Sigue practicando paso a paso."};$("#lessonEyebrow").textContent="UNIT "+String(i+1).padStart(2,"0");$("#lessonTitle").textContent=u[0];$("#lessonContent").innerHTML='<div class="lesson-copy"><h3>Explicación en español</h3><p>'+d.es+'</p><h3>Explanation in English</h3><p>'+d.en+'</p><div class="example"><b>Examples / Ejemplos</b><br>'+d.example.replaceAll("\n","<br>")+'</div><h3>Quick practice / Práctica</h3><p>'+d.q+'</p><div id="quizOptions">'+d.opts.map((o,j)=>'<button class="quiz-option" data-answer="'+j+'">'+o+'</button>').join("")+'</div><p id="quizFeedback" class="form-hint"></p></div>';$("#lessonContent").dataset.unit=i;$("#lessonContent").dataset.answer=d.a;$("#lessonContent").dataset.why=d.why;$("#lessonDialog").showModal();}
 $("#unitGrid").addEventListener("click",e=>{const b=e.target.closest("[data-unit]");if(b)openLesson(Number(b.dataset.unit));});
 $("#lessonContent").addEventListener("click",e=>{const b=e.target.closest("[data-answer]");if(!b)return;const correct=Number(b.dataset.answer)===Number($("#lessonContent").dataset.answer);$("#lessonContent").querySelectorAll(".quiz-option").forEach(x=>{x.disabled=true;if(Number(x.dataset.answer)===Number($("#lessonContent").dataset.answer))x.classList.add("correct");});if(!correct)b.classList.add("wrong");$("#quizFeedback").textContent=correct?"¡Correcto! / Correct! "+$("#lessonContent").dataset.why:"Inténtalo de nuevo en la próxima revisión. / Review the explanation. "+$("#lessonContent").dataset.why;if(correct){const i=Number($("#lessonContent").dataset.unit);if(!completed.includes(i)){completed.push(i);localStorage.setItem("gwa_completed",JSON.stringify(completed));renderUnits();}}});

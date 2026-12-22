@@ -8,7 +8,7 @@ La interfaz ya está preparada para Supabase Auth y la base de datos. Para que e
 3. En el panel del proyecto abre **SQL Editor**.
 4. Copia y ejecuta todo el contenido de `supabase/schema.sql`.
 
-Esto crea perfiles, progreso, reglas Row Level Security y la función segura de aprobación. Cada registro nuevo se crea automáticamente como alumno pendiente.
+Esto crea perfiles, progreso, historial de calificaciones, reglas Row Level Security y la función segura de aprobación. Cada registro nuevo se crea automáticamente como alumno pendiente. Las notas quedan protegidas: cada alumno ve las suyas y el administrador puede consultar todas.
 
 ## 2. Configurar las claves públicas
 1. En Supabase abre **Project Settings → API** (o **Connect**).
@@ -37,6 +37,9 @@ Los estudiantes crean su cuenta y confirman su correo. Hasta que el administrado
 - Apruébalo desde la cuenta administradora.
 - Inicia sesión como alumno y completa una unidad.
 - Comprueba en Supabase → Table Editor → `student_progress` que se guardó el progreso.
+- Completa una evaluación y comprueba que el intento se guarda en `assessment_results`.
+- Entra como administrador y abre **Administrar → Calificaciones e historial** para consultar los intentos de todos los alumnos.
+- Si una evaluación obtiene 70% o menos, confirma que aparece el plan de refuerzo y que, al completar sus ejercicios, se desbloquea la evaluación especial.
 
 ## Qué falta para producción
-La conexión depende de que completes los pasos anteriores y proporciones la URL y clave pública del proyecto. También hay que configurar el dominio final en **Authentication → URL Configuration** y revisar las opciones de correo/SMTP antes de abrir el registro al público.
+La conexión de este proyecto ya está configurada. Antes de abrir el registro al público, confirma el dominio final en **Authentication → URL Configuration** y revisa las opciones de correo/SMTP.

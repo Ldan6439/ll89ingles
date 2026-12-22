@@ -108,7 +108,6 @@ create table if not exists public.assessment_results (
   completed_at timestamptz not null default now()
 );
 create index if not exists assessment_results_user_completed_idx on public.assessment_results (user_id, completed_at desc);
-create index if not exists assessment_results_key_idx on public.assessment_results (assessment_key, completed_at desc);
 alter table public.assessment_results enable row level security;
 drop policy if exists "Students read own assessment results and admins read all" on public.assessment_results;
 create policy "Students read own assessment results and admins read all" on public.assessment_results for select to authenticated

@@ -1,30 +1,29 @@
 # Grammarway 1 Academy
 
-A responsive bilingual (Spanish/English) web academy starter based on the 20-unit Grammar Way 1 syllabus.
+A responsive bilingual (Spanish/English) web academy based on the 20-unit Grammar Way 1 syllabus.
 
-## Preview locally
-Open `index.html` in a browser. No build step is required.
-
-## Current prototype
-- Responsive academy landing page and complete 20-unit learning path.
+## Course prototype
+- Responsive academy landing page and 20-unit learning path.
 - Revision checkpoints after Units 5, 10, 15 and 20.
 - Original bilingual explanations, examples and interactive grammar questions for all 20 units.
-- Correct/incorrect feedback and local completion tracking in the current browser.
-- Demo registration request flow and local admin approval panel (press **Alt + Shift + A** on a physical keyboard).
+- Correct/incorrect feedback and completion tracking.
 
-The unit lessons are present. The revision checkpoints are currently course-navigation markers; full cumulative revision assessments still need to be implemented.
+## Supabase account integration
+The frontend now includes Supabase Auth integration, pending student registration, administrator approval, sign-in/sign-out, and cloud progress persistence.
 
-## Important: demo versus production
-This is a front-end prototype, not yet a production academy. Registration requests, approvals and progress are stored only in the browser's `localStorage`; they are not shared between devices and are not secure. The admin shortcut is for demonstration only and is not access control. Login currently does not authenticate real users.
+**It is not live until Supabase is configured.** Follow [SUPABASE_SETUP.md](SUPABASE_SETUP.md):
+1. Run [supabase/schema.sql](supabase/schema.sql) in the Supabase SQL Editor.
+2. Add the Supabase Project URL and public anon/publishable key to `supabase-config.js`.
+3. Register your own account, confirm its email, and promote that account to the first administrator using the one-time SQL statement documented in the schema/setup guide.
 
-Before inviting students, connect a real authentication and database service (planned: Supabase), enforce administrator approval on the server with database policies, and store student progress centrally. Never put service-role keys or private credentials in browser code.
+New public registrations are always assigned the student role and pending status. Administrator approval is enforced by database functions and Row Level Security. Never put a `service_role` key, secret key, or database password in browser code or GitHub.
 
-## Next development steps
-1. Build the four cumulative revision assessments.
-2. Configure Supabase authentication, profiles, pending/approved status, and row-level security.
-3. Build a protected administrator dashboard and student accounts.
-4. Store student progress centrally and add learning analytics.
-5. Deploy the site and configure production environment variables.
+## Current limitations / production checklist
+- Supabase project URL and public key still need to be supplied in `supabase-config.js`.
+- The first administrator must be bootstrapped manually in the Supabase SQL Editor.
+- Configure the production site URL and email delivery under Supabase Authentication settings.
+- Full cumulative revision assessments, a richer student dashboard, password reset UX, and production deployment remain future work.
+- The frontend lesson completion currently saves unit-level completion; quiz attempt history and detailed analytics are not yet stored.
 
 ## Content
 The book is used as a syllabus reference. Lesson explanations, examples and practice prompts are original; copyrighted pages and exercise sets are not reproduced verbatim.

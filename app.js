@@ -69,7 +69,7 @@ function selectAuthTab(next){tab=next;document.querySelectorAll(".tab").forEach(
 $("#adminOpen").onclick=openAdmin;
 $("#logoutButton").onclick=async()=>{if(!db)return;const {error}=await db.auth.signOut();if(error){toast(error.message);return;}currentUser=null;currentProfile=null;completed=[];localStorage.removeItem("gwa_completed");renderUnits();setAccountUI();toast("Sesión cerrada.");};
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>$("#"+b.dataset.close).close());
-document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));$("#authForm").querySelector('[name="name"]').parentElement.style.display=tab==="register"?"block":"none";$("#authForm").querySelector('[name="name"]').required=tab==="register";$("#authSubmit").textContent=tab==="register"?"Crear cuenta":"Entrar";$("#authHint").textContent=tab==="register"?"La cuenta quedará pendiente hasta que el administrador la apruebe.":"Inicia sesión con tu correo y contraseña.";});
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>selectAuthTab(b.dataset.tab));
 $("#authForm").onsubmit=submitAuth;
 $("#adminRequests").onclick=async e=>{const b=e.target.closest("[data-approve-user]");if(b)await approveStudent(b.dataset.approveUser);};
 $("#unitGrid").addEventListener("click",e=>{const b=e.target.closest("[data-unit]");if(b)openLesson(Number(b.dataset.unit));});

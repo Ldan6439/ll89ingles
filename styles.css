@@ -6,3 +6,5 @@
 
 /* Course revision checkpoints */
 .review-divider{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:18px 20px;margin:8px 0;border:1px dashed #b9c8b2;border-radius:14px;color:#52634d;background:#f0f4eb;font-size:.82rem;letter-spacing:.04em}.review-divider b{font-weight:800}.review-divider span{color:#75816f;letter-spacing:0}
+
+.account-status{font-size:11px;color:var(--green);font-weight:700;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}button[hidden]{display:none!important}.request-row span{overflow-wrap:anywhere;max-width:75%}.request-row button:disabled{opacity:.6;cursor:wait}

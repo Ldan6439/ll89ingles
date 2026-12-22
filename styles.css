@@ -32,3 +32,17 @@
 .assessment-question .quiz-option.selected{border-color:var(--green);background:#f0f4eb}
 .assessment-result{padding:16px;margin:18px 0;border-radius:10px;background:#f0f4eb;color:var(--ink)}
 .assessment-result h3{margin-top:0}
+
+.recovery-link{grid-column:1/-1;width:100%;padding:14px 18px;border:1px solid #d9c78c;border-radius:10px;background:#fff8e7;color:#735b1b;text-align:left;font:600 12px 'DM Sans';cursor:pointer}
+.recovery-link:hover{border-color:#a98b3d;background:#fff3d5}
+.assessment-result .button{margin-top:8px}
+.admin-subsection{margin:18px 0 8px}
+.admin-subsection h3{font:600 18px 'Playfair Display';margin:0 0 10px}
+.grade-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 10px;border:1px solid var(--line);border-radius:9px;margin:8px 0;font-size:11px}
+.grade-row div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.grade-row strong{overflow-wrap:anywhere}
+.grade-row span{color:var(--muted);font-size:10px}
+.grade-row b{white-space:nowrap;font-size:11px}
+.grade-passed{color:var(--green)}
+.grade-failed{color:#a34c31}
+@media(max-width:600px){.grade-row{align-items:flex-start;flex-direction:column}.grade-row b{white-space:normal}}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8f3" />
+  <meta name="description" content="Grammarway 1 Academy: aprende inglés paso a paso." />
+  <title>Grammarway 1 Academy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Grammarway 1 Academy inicio"><span class="brand-mark">G</span><span>Grammarway <b>1</b> Academy</span></a>
+    <nav><a href="#course">Curso</a><a href="#how">Cómo funciona</a><button class="button button-ghost" id="loginOpen">Iniciar sesión</button></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR ENGLISH JOURNEY STARTS HERE</span>
+        <h1>Pequeñas lecciones.<br><em>Grandes avances.</em></h1>
+        <p>Aprende la gramática inglesa paso a paso con explicaciones claras en español e inglés, práctica y seguimiento de tu progreso.</p>
+        <div class="hero-actions"><button class="button button-primary" id="startLearning">Explorar las unidades <span>→</span></button><a class="text-link" href="#how">Conoce la academia</a></div>
+        <div class="hero-note"><span class="avatars">✦</span> Aprende a tu ritmo · Learn at your own pace</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustración decorativa de aprendizaje">
+        <div class="sun"></div><div class="book book-back"></div><div class="book book-front"><span>ENGLISH</span><strong>Made<br>simple.</strong><small>GRAMMAR · PRACTICE · GROW</small></div>
+        <div class="spark spark-one">✳</div><div class="spark spark-two">✦</div><div class="floating-note">One step<br>at a time <b>↗</b></div>
+      </div>
+    </section>
+    <section class="stats" aria-label="Características"><div><strong>20</strong><span>unidades de aprendizaje</span></div><div><strong>ES + EN</strong><span>explicaciones bilingües</span></div><div><strong>∞</strong><span>práctica a tu ritmo</span></div></section>
+    <section class="course-section" id="course">
+      <div class="section-heading"><div><span class="eyebrow">THE LEARNING PATH</span><h2>Tu camino al inglés</h2><p>Avanza unidad por unidad. Cada paso cuenta.</p></div><div class="progress-card"><span>Tu progreso</span><strong id="progressText">0% completado</strong><div class="progress-track"><i id="progressBar"></i></div></div></div>
+      <div class="unit-grid" id="unitGrid"></div>
+    </section>
+    <section class="how-section" id="how"><span class="eyebrow">SIMPLE BY DESIGN</span><h2>Aprender, practicar, avanzar.</h2><div class="steps"><article><span>01</span><h3>Learn / Aprende</h3><p>Entiende cada regla con explicaciones sencillas en dos idiomas.</p></article><article><span>02</span><h3>Practice / Practica</h3><p>Responde preguntas y comprueba lo que has aprendido.</p></article><article><span>03</span><h3>Grow / Progresa</h3><p>Gana puntos y observa cómo crece tu dominio del inglés.</p></article></div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">G</span><span>Grammarway <b>1</b> Academy</span></a><span>Learn with confidence. Aprende con confianza.</span></footer>
+  <dialog id="lessonDialog" class="modal"><div class="modal-head"><div><span class="eyebrow" id="lessonEyebrow">UNIT 01</span><h2 id="lessonTitle">Lesson title</h2></div><button class="icon-button" data-close="lessonDialog" aria-label="Cerrar">×</button></div><div id="lessonContent"></div></dialog>
+  <dialog id="authDialog" class="modal small-modal"><div class="modal-head"><div><span class="eyebrow">WELCOME</span><h2>Entra a la academia</h2></div><button class="icon-button" data-close="authDialog" aria-label="Cerrar">×</button></div><div class="tabs"><button class="tab active" data-tab="register">Crear cuenta</button><button class="tab" data-tab="login">Iniciar sesión</button></div><form id="authForm"><label>Nombre<input name="name" autocomplete="name" required placeholder="Tu nombre" /></label><label>Correo electrónico<input name="email" type="email" autocomplete="email" required placeholder="nombre@correo.com" /></label><label>Contraseña<input name="password" type="password" minlength="6" required placeholder="Mínimo 6 caracteres" /></label><button class="button button-primary full" type="submit" id="authSubmit">Solicitar acceso</button><p class="form-hint" id="authHint">El administrador debe aprobar tu solicitud antes de entrar.</p></form></dialog>
+  <dialog id="adminDialog" class="modal"><div class="modal-head"><div><span class="eyebrow">ACADEMY MANAGEMENT</span><h2>Panel de administrador</h2></div><button class="icon-button" data-close="adminDialog" aria-label="Cerrar">×</button></div><p class="form-hint">Vista de demostración local. La aprobación real y segura requiere configurar el servidor de autenticación.</p><div id="adminRequests"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

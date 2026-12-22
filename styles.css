@@ -16,3 +16,19 @@
 .practice-card h3{margin:0 0 8px!important;font-size:15px!important}
 .practice-card p{margin:8px 0}
 .practice-card .quiz-option{margin:7px 0}
+
+/* Revision and final assessment cards */
+.assessment-link{width:100%;text-align:left;cursor:pointer;font:inherit;justify-content:space-between;transition:border-color .2s,transform .2s}
+.assessment-link:hover,.final-assessment-card:hover{border-color:var(--green);transform:translateY(-1px)}
+.assessment-link span{display:flex;flex-direction:column;gap:5px}
+.assessment-link small{font-size:.72rem;color:var(--muted);letter-spacing:0}
+.assessment-link strong{font-size:.72rem;color:var(--green);white-space:nowrap}
+.final-assessment-card{grid-column:1/-1;display:flex;flex-direction:column;align-items:flex-start;gap:9px;text-align:left;padding:22px;border:1px solid #9eae91;border-radius:14px;background:#f0f4eb;color:var(--ink);cursor:pointer;font:inherit;transition:border-color .2s,transform .2s}
+.final-assessment-card strong{font:600 22px 'Playfair Display'}
+.final-assessment-card span:not(.final-eyebrow){font-size:12px;color:var(--muted)}
+.final-assessment-card b,.final-eyebrow{font-size:11px;letter-spacing:.08em;color:var(--green)}
+.assessment-topic{font-size:10px;letter-spacing:.08em;color:var(--green);font-weight:800}
+.assessment-progress{position:sticky;top:0;background:#fff;padding:10px 0;font-size:12px;font-weight:700;color:var(--green);z-index:1}
+.assessment-question .quiz-option.selected{border-color:var(--green);background:#f0f4eb}
+.assessment-result{padding:16px;margin:18px 0;border-radius:10px;background:#f0f4eb;color:var(--ink)}
+.assessment-result h3{margin-top:0}

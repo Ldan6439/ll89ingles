@@ -7,7 +7,8 @@ Open `index.html in a browser. No build step is required.
 
 ## Included in this first version
 - Responsive academy landing page.
-- 20-unit learning path with sample bilingual lessons.
+- 20-unit learning path in the book's index order, with revision checkpoints after Units 5, 10, 15 and 20.
+- Original bilingual sample lessons and practice for the first three units.
 - Three sample interactive grammar practices.
 - Local progress tracking in the current browser.
 - Demo registration request flow and local admin approval panel (press **Alt + Shift + A** on a physical keyboard).
@@ -18,10 +19,10 @@ This first version is a front-end prototype. Registration requests, approvals an
 Before inviting students, connect a real authentication and database service (planned: Supabase), enforce administrator approval on the server with database policies, and store student progress in the database. Never put service-role keys or private credentials in browser code.
 
 ## Next development steps
-1. Confirm the exact Grammarway 1 unit index from the user's authorized course materials.
-2. Replace provisional unit names and expand lessons with original explanations and exercises.
-3. Configure Supabase authentication, profiles, pending/approved status, and row-level security.
-4. Build a protected administrator dashboard and student accounts.
+1. Expand original bilingual lessons and practice for all 20 units and four revision checkpoints.
+2. Configure Supabase authentication, profiles, pending/approved status, and row-level security.
+3. Build a protected administrator dashboard and student accounts.
+4. Store student progress centrally and add learning analytics.
 5. Deploy the site (for example, with Vercel) and configure environment variables.
 
 ## Content

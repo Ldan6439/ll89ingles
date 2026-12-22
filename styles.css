@@ -8,3 +8,11 @@
 .review-divider{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:18px 20px;margin:8px 0;border:1px dashed #b9c8b2;border-radius:14px;color:#52634d;background:#f0f4eb;font-size:.82rem;letter-spacing:.04em}.review-divider b{font-weight:800}.review-divider span{color:#75816f;letter-spacing:0}
 
 .account-status{font-size:11px;color:var(--green);font-weight:700;max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}button[hidden]{display:none!important}.request-row span{overflow-wrap:anywhere;max-width:75%}.request-row button:disabled{opacity:.6;cursor:wait}
+
+/* Lesson audio and expanded practice */
+.lesson-copy .button-secondary{display:inline-flex;align-items:center;gap:8px;background:#f0f4ec;color:var(--green);border:1px solid var(--line);border-radius:8px;padding:10px 13px;margin:4px 0 12px;font:600 12px 'DM Sans';cursor:pointer}
+.lesson-copy .button-secondary:hover{border-color:var(--green);background:#e7efe2}
+.practice-card{border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0;background:#fff}
+.practice-card h3{margin:0 0 8px!important;font-size:15px!important}
+.practice-card p{margin:8px 0}
+.practice-card .quiz-option{margin:7px 0}

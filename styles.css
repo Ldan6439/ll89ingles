@@ -196,3 +196,9 @@ footer{border-top:2px solid #e6eee3;background:#fff}
 @keyframes garlandShimmer{from{opacity:.9;filter:drop-shadow(0 0 1px #fff0a0)}to{opacity:1;filter:drop-shadow(0 0 5px #ffe58a)}}
 @media(prefers-reduced-motion:reduce){.topbar:after{animation:none}}
 @media(max-width:600px){.topbar:after{inset:0;background-size:100% 100%}.topbar>.brand .brand-full-name{margin:2px 4px!important;padding:8px 6px!important}}
+
+/* Restaurar encabezado original: sin adornos navideños */
+.topbar:after{content:none!important;display:none!important;background:none!important;animation:none!important}
+.topbar{isolation:auto!important;border-bottom:1px solid var(--line)!important;box-shadow:none!important;background:#ffffffb8!important}
+.topbar>.brand .brand-full-name{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;margin:0!important;padding:0!important;text-align:left!important}
+.topbar>.brand .brand-full-name:before,.topbar>.brand .brand-full-name:after{content:none!important;display:none!important;animation:none!important}

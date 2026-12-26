@@ -1,6 +1,6 @@
-# Grammarway 1 Academy
+# Academia Lic. Luis Leonel de Inglés
 
-A responsive bilingual (Spanish/English) web academy based on the 20-unit Grammar Way 1 syllabus.
+Academia web bilingüe (español/inglés) basada en el temario de Grammar Way 1.
 
 ## Course prototype
 - Responsive academy landing page and 20-unit learning path.

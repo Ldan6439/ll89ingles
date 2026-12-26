@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" preserveAspectRatio="none">
+<defs>
+ <filter id="glow" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <radialGradient id="red"><stop stop-color="#fff8d8"/><stop offset=".35" stop-color="#ff9a82"/><stop offset="1" stop-color="#d92735"/></radialGradient>
+ <radialGradient id="gold"><stop stop-color="#fffde0"/><stop offset=".35" stop-color="#fff08a"/><stop offset="1" stop-color="#e5a900"/></radialGradient>
+ <radialGradient id="blue"><stop stop-color="#e9ffff"/><stop offset=".35" stop-color="#8be4ff"/><stop offset="1" stop-color="#1685c8"/></radialGradient>
+ <radialGradient id="green"><stop stop-color="#efffe7"/><stop offset=".35" stop-color="#a8f28b"/><stop offset="1" stop-color="#268a42"/></radialGradient>
+</defs>
+<g fill="none" stroke="#286b3c" stroke-width="5" stroke-linecap="round">
+ <path d="M18 27 C90 2 145 52 220 27 S350 2 425 27 S555 52 630 27 S760 2 835 27 S930 47 982 23"/>
+ <path d="M18 153 C90 128 145 178 220 153 S350 128 425 153 S555 178 630 153 S760 128 835 153 S930 173 982 149"/>
+ <path d="M20 28 C2 65 37 112 18 153 M980 23 C998 63 965 112 982 150"/>
+</g>
+<g stroke="#286b3c" stroke-width="2.5" fill="none">
+ <path d="M75 18v12 M165 25v12 M255 18v12 M345 25v12 M435 18v12 M525 25v12 M615 18v12 M705 25v12 M795 18v12 M885 25v12 M75 145v12 M165 152v12 M255 145v12 M345 152v12 M435 145v12 M525 152v12 M615 145v12 M705 152v12 M795 145v12 M885 152v12"/>
+</g>
+<g filter="url(#glow)" stroke="#fff9dc" stroke-width="1.5">
+ <g fill="url(#red)"><circle cx="75" cy="35" r="7"/><circle cx="255" cy="35" r="7"/><circle cx="435" cy="35" r="7"/><circle cx="615" cy="35" r="7"/><circle cx="795" cy="35" r="7"/><circle cx="165" cy="163" r="7"/><circle cx="345" cy="163" r="7"/><circle cx="525" cy="163" r="7"/><circle cx="705" cy="163" r="7"/><circle cx="885" cy="163" r="7"/></g>
+ <g fill="url(#gold)"><circle cx="165" cy="42" r="7"/><circle cx="345" cy="42" r="7"/><circle cx="525" cy="42" r="7"/><circle cx="705" cy="42" r="7"/><circle cx="885" cy="42" r="7"/><circle cx="75" cy="156" r="7"/><circle cx="255" cy="156" r="7"/><circle cx="435" cy="156" r="7"/><circle cx="615" cy="156" r="7"/><circle cx="795" cy="156" r="7"/></g>
+ <g fill="url(#blue)"><circle cx="20" cy="65" r="7"/><circle cx="20" cy="115" r="7"/><circle cx="980" cy="65" r="7"/><circle cx="980" cy="115" r="7"/></g>
+ <g fill="url(#green)"><circle cx="20" cy="90" r="7"/><circle cx="980" cy="90" r="7"/></g>
+</g>
+</svg>

@@ -1,6 +1,6 @@
-# Academia Lic. Luis Leonel de Inglés
+# Academia de inglés Lic. Idalis Blanco y Lic. Luis Leonel Rosabales Alumno ayudante Liam Luis
 
-Academia web bilingüe (español/inglés) basada en el temario de Grammar Way 1.
+Academia web bilingüe (español/inglés) basada en el temario de Grammar Way 1.\n\n**Docentes:** Lic. Idalis Blanco y Lic. Luis Leonel Rosabales.  \n**Alumno ayudante:** Liam Luis.
 
 ## Course prototype
 - Responsive academy landing page and 20-unit learning path.

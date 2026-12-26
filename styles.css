@@ -186,3 +186,13 @@ footer{border-top:2px solid #e6eee3;background:#fff}
   .topbar:after{inset:5px 6px;border-width:2px;border-radius:13px}
   .topbar>.brand .brand-full-name{margin:2px 4px;padding:8px 6px}
 }
+
+/* Guirnalda ilustrada: cable verde curvo y bombillitos luminosos, sin marco rectangular */
+.topbar{position:relative;isolation:isolate;border:0!important;border-bottom:0!important;box-shadow:none!important;background:transparent!important}
+.topbar:after{content:"";position:absolute;z-index:4;pointer-events:none;inset:0;background:url("christmas-garland.svg") center center/100% 100% no-repeat;opacity:1;filter:drop-shadow(0 1px 2px #1e542a55);animation:garlandShimmer 2.8s ease-in-out infinite alternate}
+.topbar>.brand,.topbar>nav{position:relative;z-index:2}
+.topbar>.brand .brand-full-name{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;margin:4px 8px!important;padding:10px 12px!important}
+.topbar>.brand .brand-full-name:before,.topbar>.brand .brand-full-name:after{content:none!important;display:none!important}
+@keyframes garlandShimmer{from{opacity:.9;filter:drop-shadow(0 0 1px #fff0a0)}to{opacity:1;filter:drop-shadow(0 0 5px #ffe58a)}}
+@media(prefers-reduced-motion:reduce){.topbar:after{animation:none}}
+@media(max-width:600px){.topbar:after{inset:0;background-size:100% 100%}.topbar>.brand .brand-full-name{margin:2px 4px!important;padding:8px 6px!important}}

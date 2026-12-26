@@ -89,3 +89,6 @@ footer{border-top:2px solid #e6eee3;background:#fff}
 
 /* Persistent status message for students awaiting approval */
 .pending-notice{display:block;margin-top:14px;padding:13px 15px;border:1px solid #e6c76b;border-left:4px solid #c89521;border-radius:12px;background:#fff8e5;color:#76560f;font-weight:700;line-height:1.5}
+
+.request-actions{display:flex;gap:8px;flex-shrink:0}.request-row .request-actions button:last-child{background:#fff;color:#765b50;border:1px solid #dbc9c2}.request-row{gap:12px}
+@media(max-width:520px){.request-row{align-items:flex-start;flex-direction:column}.request-actions{width:100%}.request-actions button{flex:1}}

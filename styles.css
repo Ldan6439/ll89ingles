@@ -101,3 +101,42 @@ footer{border-top:2px solid #e6eee3;background:#fff}
 @keyframes christmasTwinkle{from{opacity:.72;filter:drop-shadow(0 0 2px #f5d86b)}to{opacity:1;filter:drop-shadow(0 0 6px #ffcf52)}}
 @media(prefers-reduced-motion:reduce){.topbar>.brand .brand-full-name:before,.topbar>.brand .brand-full-name:after{animation:none}}
 @media(max-width:600px){.topbar>.brand .brand-full-name{padding:13px 9px;margin:2px 0}.topbar>.brand .brand-full-name:before,.topbar>.brand .brand-full-name:after{font-size:9px;letter-spacing:0}}
+
+/* Lucecitas navideñas rodeando todo el contorno del nombre */
+.topbar>.brand .brand-full-name{
+  position:relative;
+  display:block;
+  padding:13px 15px;
+  margin:7px 10px;
+  text-align:center;
+  border:1px solid #e6eadf;
+  border-radius:12px;
+  background:#fff;
+  box-shadow:0 2px 0 #e8eee3;
+  z-index:0;
+}
+.topbar>.brand .brand-full-name:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  inset:-9px;
+  border-radius:17px;
+  pointer-events:none;
+  background:
+    radial-gradient(circle,#f04b45 0 3px,transparent 4px) left top/25px 9px repeat-x,
+    radial-gradient(circle,#ffd34e 0 3px,transparent 4px) right bottom/25px 9px repeat-x,
+    radial-gradient(circle,#54b96a 0 3px,transparent 4px) left top/9px 25px repeat-y,
+    radial-gradient(circle,#4da8e8 0 3px,transparent 4px) right bottom/9px 25px repeat-y;
+  filter:drop-shadow(0 0 3px #f4d56d);
+  animation:edgeLightsGlow 1.8s ease-in-out infinite alternate;
+}
+.topbar>.brand .brand-full-name:after{content:none}
+@keyframes edgeLightsGlow{
+  from{filter:drop-shadow(0 0 1px #f4d56d);opacity:.82}
+  to{filter:drop-shadow(0 0 5px #f4d56d);opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.topbar>.brand .brand-full-name:before{animation:none}}
+@media(max-width:600px){
+  .topbar>.brand .brand-full-name{padding:12px 10px;margin:8px 9px}
+  .topbar>.brand .brand-full-name:before{inset:-8px;background-size:22px 8px,22px 8px,8px 22px,8px 22px}
+}

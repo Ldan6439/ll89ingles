@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#f7f8f3" />
-  <meta name="description" content="Academia Lic. Luis Leonel de Inglés: aprende inglés paso a paso." />
-  <title>Academia Lic. Luis Leonel de Inglés</title>
+  <meta name="description" content="Academia de inglés dirigida por la Lic. Idalis Blanco y el Lic. Luis Leonel Rosabales, con el alumno ayudante Liam Luis." />
+  <title>Academia de inglés Lic. Idalis Blanco y Lic. Luis Leonel Rosabales Alumno ayudante Liam Luis</title>
   <link rel="stylesheet" href="styles.css" />
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase-config.js"></script>
@@ -13,7 +13,7 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#" aria-label="Academia Lic. Luis Leonel de Inglés, inicio"><span class="brand-mark">LL</span><span>Academia Lic. Luis Leonel de Inglés</span></a>
+    <a class="brand" href="#" aria-label="Academia de inglés Lic. Idalis Blanco y Lic. Luis Leonel Rosabales Alumno ayudante Liam Luis, inicio"><span class="brand-mark">AI</span><span>Academia de Inglés</span></a>
     <nav><a href="#course">Curso</a><a href="#how">Cómo funciona</a><span id="accountStatus" class="account-status" aria-live="polite"></span><button class="button button-ghost" id="adminOpen" hidden>Administrar</button><button class="button button-ghost" id="logoutButton" hidden>Cerrar sesión</button><button class="button button-ghost" id="loginOpen">Acceder</button></nav>
   </header>
   <main>
@@ -37,7 +37,7 @@
     </section>
     <section class="how-section" id="how"><span class="eyebrow">SIMPLE BY DESIGN</span><h2>Aprender, practicar, avanzar.</h2><div class="steps"><article><span>01</span><h3>Learn / Aprende</h3><p>Entiende cada regla con explicaciones sencillas en dos idiomas.</p></article><article><span>02</span><h3>Practice / Practica</h3><p>Responde preguntas y comprueba lo que has aprendido.</p></article><article><span>03</span><h3>Grow / Progresa</h3><p>Gana puntos y observa cómo crece tu dominio del inglés.</p></article></div></section>
   </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">LL</span><span>Academia Lic. Luis Leonel de Inglés</span></a><span>Learn with confidence. Aprende con confianza.</span></footer>
+  <footer><a class="brand" href="#"><span class="brand-mark">LL</span><span>Academia de inglés Lic. Idalis Blanco y Lic. Luis Leonel Rosabales Alumno ayudante Liam Luis</span></a><span>Learn with confidence. Aprende con confianza.</span></footer>
   <dialog id="lessonDialog" class="modal"><div class="modal-head"><div><span class="eyebrow" id="lessonEyebrow">UNIT 01</span><h2 id="lessonTitle">Lesson title</h2></div><button class="icon-button" data-close="lessonDialog" aria-label="Cerrar">×</button></div><div id="lessonContent"></div></dialog>
   <dialog id="authDialog" class="modal small-modal"><div class="modal-head"><div><span class="eyebrow">¡A JUGAR Y APRENDER!</span><h2>Entra a la academia</h2></div><button class="icon-button" data-close="authDialog" aria-label="Cerrar">×</button></div><div class="tabs"><button class="tab active" data-tab="register">Crear cuenta</button><button class="tab" data-tab="login">Iniciar sesión</button></div><form id="authForm"><label>Nombre<input name="name" autocomplete="name" required placeholder="Tu nombre" /></label><label>Correo electrónico<input name="email" type="email" autocomplete="email" required placeholder="nombre@correo.com" /></label><label>Contraseña<input name="password" type="password" minlength="8" required placeholder="Mínimo 8 caracteres" /></label><button class="button button-primary full" type="submit" id="authSubmit">Solicitar acceso</button><p class="form-hint" id="authHint">El administrador debe aprobar tu solicitud antes de entrar.</p></form></dialog>
   <dialog id="adminDialog" class="modal"><div class="modal-head"><div><span class="eyebrow">ACADEMY MANAGEMENT</span><h2>Panel de administrador</h2></div><button class="icon-button" data-close="adminDialog" aria-label="Cerrar">×</button></div><p class="form-hint">Solicitudes pendientes de aprobación. Las acciones se validan en Supabase y requieren rol de administrador.</p><div class="admin-subsection"><h3>Solicitudes pendientes</h3><div id="adminRequests"></div></div><div class="admin-subsection"><h3>Calificaciones e historial</h3><p class="form-hint">Resultados de evaluaciones y recuperaciones de todos los alumnos.</p><div id="adminGrades"></div></div></dialog>
